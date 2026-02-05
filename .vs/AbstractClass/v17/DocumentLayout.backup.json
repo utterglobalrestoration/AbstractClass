@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|c:\\users\\s117240\\source\\repos\\abstractclass\\abstractclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|solutionrelative:abstractclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|c:\\users\\s117240\\source\\repos\\abstractclass\\abstractclass\\penny.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|solutionrelative:abstractclass\\penny.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|c:\\users\\s117240\\source\\repos\\abstractclass\\abstractclass\\coinjar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|solutionrelative:abstractclass\\coinjar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|c:\\users\\s117240\\source\\repos\\abstractclass\\abstractclass\\nickel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|solutionrelative:abstractclass\\nickel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|c:\\users\\s117240\\source\\repos\\abstractclass\\abstractclass\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|solutionrelative:abstractclass\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|c:\\users\\s117240\\source\\repos\\abstractclass\\abstractclass\\dime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|solutionrelative:abstractclass\\dime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|c:\\users\\s117240\\source\\repos\\abstractclass\\abstractclass\\quarter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DFE946-EB69-406C-B554-78EAC0B8E774}|AbstractClass\\AbstractClass.csproj|solutionrelative:abstractclass\\quarter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Quarter.cs",
+              "DocumentMoniker": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Quarter.cs",
+              "RelativeDocumentMoniker": "AbstractClass\\Quarter.cs",
+              "ToolTip": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Quarter.cs",
+              "RelativeToolTip": "AbstractClass\\Quarter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T16:51:51.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dime.cs",
+              "DocumentMoniker": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Dime.cs",
+              "RelativeDocumentMoniker": "AbstractClass\\Dime.cs",
+              "ToolTip": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Dime.cs",
+              "RelativeToolTip": "AbstractClass\\Dime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:22:58.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Nickel.cs",
+              "DocumentMoniker": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Nickel.cs",
+              "RelativeDocumentMoniker": "AbstractClass\\Nickel.cs",
+              "ToolTip": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Nickel.cs",
+              "RelativeToolTip": "AbstractClass\\Nickel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:21:17.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Penny.cs",
+              "DocumentMoniker": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Penny.cs",
+              "RelativeDocumentMoniker": "AbstractClass\\Penny.cs",
+              "ToolTip": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Penny.cs",
+              "RelativeToolTip": "AbstractClass\\Penny.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:04:20.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Coin.cs",
+              "DocumentMoniker": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Coin.cs",
+              "RelativeDocumentMoniker": "AbstractClass\\Coin.cs",
+              "ToolTip": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Coin.cs",
+              "RelativeToolTip": "AbstractClass\\Coin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:49:57.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Program.cs",
+              "RelativeDocumentMoniker": "AbstractClass\\Program.cs",
+              "ToolTip": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\Program.cs",
+              "RelativeToolTip": "AbstractClass\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:46:03.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoinJar.cs",
+              "DocumentMoniker": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\CoinJar.cs",
+              "RelativeDocumentMoniker": "AbstractClass\\CoinJar.cs",
+              "ToolTip": "C:\\Users\\s117240\\source\\repos\\AbstractClass\\AbstractClass\\CoinJar.cs",
+              "RelativeToolTip": "AbstractClass\\CoinJar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:24:43.534Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
